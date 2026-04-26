@@ -1,0 +1,1 @@
+export { generateMockData } from './mock-data-generator';

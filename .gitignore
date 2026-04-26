@@ -1,0 +1,15 @@
+.env
+node_modules/
+data/
+logs/
+__pycache__/
+dist/
+build/
+coverage/
+.pytest_cache/
+.ruff_cache/
+score.json
+*.log
+*.tmp
+*.temp
+.DS_Store
